@@ -1,0 +1,17 @@
+# saved games
+*.json
+
+# compiled python files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore system-generated files
+.DS_Store
+Thumbs.db
+
+# Ignore environment and secret files
+.env
+config.json
+secrets.*
